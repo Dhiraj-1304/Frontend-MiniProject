@@ -27,6 +27,7 @@ const collectionSlice = createSlice({
             console.log(state.items);
             
             localStorage.setItem('collection', JSON.stringify(state.items))
+            console.log("save to collection")
         },
         clearCollection: (state) => {
             state.items = []

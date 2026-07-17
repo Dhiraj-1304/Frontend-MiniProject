@@ -5,7 +5,7 @@ import {
   setResults,
 } from "../redux/features/searchSlice";
 import { fetchPhotos, fetchVideos, fetchGif } from "../api/mediaApi";
-import { store } from "../redux/store";
+// import { store } from "../redux/store";
 import { useEffect } from "react";
 import { ResultCard } from "./ResultCard";
 
