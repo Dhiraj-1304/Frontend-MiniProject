@@ -4,7 +4,7 @@ export const searchSlice = createSlice({
   name : "search",
   initialState : {
     query : '',
-    activeTab : '',
+    activeTab : 'photos',
     results :[],
     loading : false,
     error : null
